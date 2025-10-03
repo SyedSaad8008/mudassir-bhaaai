@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Library Management</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <h1>📚 Library Management System</h1>
+
+  <div class="container">
+    <h2>Add Book</h2>
+    <form id="addBookForm">
+      <input type="text" name="id" placeholder="Book ID" required>
+      <input type="text" name="title" placeholder="Title" required>
+      <input type="text" name="author" placeholder="Author" required>
+      <button type="submit">Add</button>
+    </form>
+  </div>
+
+  <div class="container">
+    <h2>Search Book</h2>
+    <form id="searchForm">
+      <input type="text" name="id" placeholder="Book ID" required>
+      <button type="submit">Search</button>
+    </form>
+    <div id="searchResult"></div>
+  </div>
+
+  <div class="container">
+    <h2>Issue Book</h2>
+    <form id="issueForm">
+      <input type="text" name="id" placeholder="Book ID" required>
+      <input type="text" name="student" placeholder="Student Name" required>
+      <button type="submit">Issue</button>
+    </form>
+    <div id="issueResult"></div>
+  </div>
+
+  <div class="container">
+    <h2>Return Book</h2>
+    <form id="returnForm">
+      <input type="text" name="id" placeholder="Book ID" required>
+      <button type="submit">Return</button>
+    </form>
+    <div id="returnResult"></div>
+  </div>
+
+  <div class="container">
+    <h2>All Books</h2>
+    <button onclick="displayBooks()">Refresh</button>
+    <table id="bookTable">
+      <tr><th>ID</th><th>Title</th><th>Author</th><th>Status</th></tr>
+    </table>
+  </div>
+
+<script src="/static/script.js"></script>
+</body>
+</html>

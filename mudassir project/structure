@@ -1,0 +1,6 @@
+library-app/
+│── static/
+│   ├── style.css
+│── templates/
+│   ├── index.html
+│── app.py
